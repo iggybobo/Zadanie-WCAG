@@ -1,0 +1,111 @@
+@font-face {
+    font-family: 'Smooth';  /* Wybierz nazwę, np. 'DemoFont' */
+    src: url('../font/Nightydemo.otf') format('opentype');
+}
+
+
+
+
+
+*{
+    box-sizing: border-box;
+}
+
+
+
+html, body{
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+}
+
+
+header{
+    background-color: #40513B;
+    height: 12vh;
+    width: 100%;
+    font-family: 'Smooth';
+    font-size: 100px;
+    text-align: center;
+    color: #E67E22;
+    z-index: 2;
+}
+
+
+main{
+    background-color: #E5D9B6;
+    height: 82vh;
+    width: 100%;
+    overflow: auto;
+    position: relative;
+    padding-bottom: 2vh;
+    scroll-behavior: smooth;
+}
+
+
+footer{
+    background-color: #40513B;
+    height: 6vh;
+    width: 100%;
+    z-index: 2;
+}
+
+footer p{
+    text-decoration: none;
+    color: #E67E22;
+    font-size: 30px;
+    font-family: 'Smooth';
+    text-align: center;
+    margin-top: 0.5vh;
+}
+
+
+
+
+code{
+    background-color: rgb(78, 78, 78);
+    border-radius: 3px;
+    color: rgb(224, 221, 221);
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    scrollbar-width: none;
+}
+
+
+a{
+    text-decoration: none;
+    color: #E5D9B6;
+}
+
+
+li{
+    text-align: center;
+    font-size: 22px;
+}
+
+main p{
+    text-align: center;
+    font-size: 22px;
+    margin: 0 10vw;
+    margin-bottom: 10vh;
+
+}
+
+
+h2{
+    font-family: 'Smooth';
+    color: #628141;
+    font-size: 60px;
+ 
+}
